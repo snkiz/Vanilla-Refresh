@@ -61,6 +61,7 @@ playsound block.wood.place block @a[distance=..20] ~ ~ ~ .2 2
 
 
 
+tag @s remove refresh_player_crafted
 advancement revoke @s through vanilla_refresh:craft/any
 advancement revoke @s only vanilla_refresh:craft/any_stacks
 

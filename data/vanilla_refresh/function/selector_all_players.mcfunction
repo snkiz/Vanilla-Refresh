@@ -147,7 +147,7 @@ execute if data storage vanilla_refresh_config:config config{anim_water:1} if en
 execute if data storage vanilla_refresh_config:config config{anim_water:1} if entity @s[predicate=vanilla_refresh:condition/fall_1] store result score @s refresh_fallspeed run data get entity @s Motion[1] 100
 
 #craft sound
-execute if data storage vanilla_refresh_config:config config{craftsound:1} if entity @s[advancements={vanilla_refresh:craft/any=true}] run function vanilla_refresh:block/craft_sound/any
+execute if data storage vanilla_refresh_config:config config{craftsound:1} if entity @s[tag=refresh_player_crafted] run function vanilla_refresh:block/craft_sound/any
 
 
 

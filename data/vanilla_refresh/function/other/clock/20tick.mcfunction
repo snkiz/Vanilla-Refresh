@@ -40,6 +40,10 @@ execute if data storage vanilla_refresh_config:config config{tips_refresh:1} as 
 # deaths(2) - deaths = decimal only
 
 
+#craft sound: catches a craft that was granted while the setting was off
+execute if data storage vanilla_refresh_config:config config{craftsound:1} run tag @a[advancements={vanilla_refresh:craft/any=true}] add refresh_player_crafted
+
+
 #piglin trims
 execute if data storage vanilla_refresh_config:config config{armortrimmed_mobs:1} as @e[type=piglin,tag=!refresh_piglin_trimchecked,predicate=vanilla_refresh:wearing/armor] run function vanilla_refresh:entity/trims/piglin/a_main
 tag @e[type=piglin] add refresh_piglin_trimchecked
