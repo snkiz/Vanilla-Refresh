@@ -104,6 +104,7 @@ data modify storage vanilla_refresh_config:config config.echo set value 0
 
 data modify storage vanilla_refresh_config:config config.command_block set value 0
 #data modify storage vanilla_refresh_config:config config.giveclearing set value 0
+data modify storage vanilla_refresh_config:config config.wands set value 0
 #data modify storage vanilla_refresh_config:config config.wands_survival set value 0
 
 

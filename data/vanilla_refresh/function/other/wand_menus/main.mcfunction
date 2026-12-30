@@ -1,3 +1,4 @@
+execute if data storage vanilla_refresh_config:config config{wands:0} run return run tellraw @s {"translate":"Builder wands are turned off in the settings","color":"red"}
 
 tellraw @s [{"text": " "}]
 

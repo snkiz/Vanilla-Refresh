@@ -1,3 +1,4 @@
+execute if data storage vanilla_refresh_config:config config{wands:0} run return run function vanilla_refresh:wand/z/off
 
 
 
