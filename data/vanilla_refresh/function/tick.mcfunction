@@ -117,8 +117,7 @@ execute if data storage vanilla_refresh_config:config config{soul:1} as @e[type=
 execute if data storage vanilla_refresh_config:config config{witherhead:1} as @e[type=wither,tag=!refresh_entity_disabledwitherhead] at @s run function vanilla_refresh:entity/wither_head/wither
 execute if data storage vanilla_refresh_config:config config{witherhead:1} as @e[type=marker,tag=refresh_entity_witherhead] at @s unless entity @e[distance=..0.001,type=wither] run function vanilla_refresh:entity/wither_head/drop
 
-#armor stand
-execute if data storage vanilla_refresh_config:config config{armorstand:1} as @e[type=armor_stand,tag=refresh_entity_stand] at @s if entity @p[distance=..32] run function vanilla_refresh:entity/armor_stand/root
+#armor stand: moved to other/clock/2tick
 
 #homing experience
 execute if data storage vanilla_refresh_config:config config{homingxp:1} in the_end positioned 0 85 0 run tag @e[distance=..16,type=experience_orb] add refresh_disabledhoming
