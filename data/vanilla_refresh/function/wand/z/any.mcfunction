@@ -1,4 +1,7 @@
 
+#builder wands turned off
+execute if data storage vanilla_refresh_config:config config{wands:0} run return run function vanilla_refresh:wand/z/off
+
 execute unless entity @s[tag=refresh_operator] run advancement revoke @s from vanilla_refresh:wand/brush_cookie
 execute unless entity @s[tag=refresh_operator] run return fail
 
