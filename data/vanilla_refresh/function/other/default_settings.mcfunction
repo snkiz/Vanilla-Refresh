@@ -81,7 +81,7 @@ execute unless data storage vanilla_refresh_config:config config.soul_despawntim
 
 execute unless data storage vanilla_refresh_config:config config.homingxp run data modify storage vanilla_refresh_config:config config.homingxp set value 1
 
-execute unless data storage vanilla_refresh_config:config config.cropsxp run data modify storage vanilla_refresh_config:config config.cropsxp set value 1
+execute unless data storage vanilla_refresh_config:config config.cropsxp run data modify storage vanilla_refresh_config:config config.cropsxp set value 0
 
 execute unless data storage vanilla_refresh_config:config config.healthsound run data modify storage vanilla_refresh_config:config config.healthsound set value 1
 
