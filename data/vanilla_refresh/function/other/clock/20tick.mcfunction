@@ -26,6 +26,9 @@ execute if data storage vanilla_refresh_config:config config{jukebox_stop_sound:
 execute if data storage vanilla_refresh_config:config config{babyzombie:1} as @e[type=#vanilla_refresh:baby_monster,tag=!refresh_skip_babyzombie,tag=!refresh_babyzombie,tag=!ultris_giant_troop,nbt={IsBaby:1b}] at @s run function vanilla_refresh:entity/baby_zombie/init
 
 
+#crops xp: removes the markers left behind when the setting is off
+execute if data storage vanilla_refresh_config:config config{cropsxp:0} run kill @e[type=marker,tag=refresh_entity_crop]
+
 #tip
 execute if data storage vanilla_refresh_config:config config{tips_refresh:1} as @a run function vanilla_refresh:other_features/tip/specific/a_main2
 
