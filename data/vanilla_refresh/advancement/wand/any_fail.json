@@ -5,16 +5,6 @@
       "conditions": {
         "player": [
           {
-            "condition": "minecraft:inverted",
-            "term": {
-              "condition": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "nbt": "{Tags:[\"refresh_operator\"]}"
-              }
-            }
-          },
-          {
             "condition": "minecraft:value_check",
             "value": {
               "type": "minecraft:score",
@@ -64,6 +54,16 @@
               }
               }
             ]
+          },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:[\"refresh_operator\"]}"
+              }
+            }
           }
         ]
       }
