@@ -151,11 +151,9 @@ execute if data storage vanilla_refresh_config:config config{craftsound:1} if en
 
 
 
-advancement revoke @s only vanilla_refresh:player/killed_mob
-
 execute if score 5tick refresh_clock matches 1 run advancement revoke @s through vanilla_refresh:player/fall_high
 
-advancement revoke @s through vanilla_refresh:player/enchanted_item
+execute if entity @s[advancements={vanilla_refresh:player/enchanted_item=true}] run advancement revoke @s through vanilla_refresh:player/enchanted_item
 
 
 #
