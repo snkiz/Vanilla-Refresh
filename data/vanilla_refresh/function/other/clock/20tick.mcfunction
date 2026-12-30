@@ -13,6 +13,9 @@ execute if data storage vanilla_refresh_config:config config{cyclestats:1} run f
 execute if data storage vanilla_refresh_config:config config{jukebox_stop_sound:1} as @a at @s unless entity @n[distance=..40,tag=refresh_entity_jukebox,type=marker] run tag @s remove refresh_hears_jukebox
 
 
+#dynamic light: removes the lights and markers left behind when the setting is off
+execute if data storage vanilla_refresh_config:config config{torch:0} as @e[type=marker,tag=refresh_entity_lightblock] at @s run function vanilla_refresh:block/torch/clear
+
 
 # timestopper
     #reset
