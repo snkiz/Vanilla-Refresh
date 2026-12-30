@@ -7,7 +7,10 @@
 
 
 execute if entity @s[type=!player] store result score @s refresh_health run data get entity @s Health
-execute store result score @s refresh_health_absorption run data get entity @s AbsorptionAmount
+scoreboard players set @s refresh_health_absorption 0
+execute if entity @s[type=!player] store result score @s refresh_health_absorption run data get entity @s AbsorptionAmount
+#reading a player's data is slow, so only do it when they have the absorption effect
+execute if entity @s[type=player] if predicate vanilla_refresh:condition/absorption store result score @s refresh_health_absorption run data get entity @s AbsorptionAmount
 
 execute if entity @s[type=ender_dragon] run scoreboard players operation @s refresh_health = @s trueEnding_health
 

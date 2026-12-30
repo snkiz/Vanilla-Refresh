@@ -36,13 +36,6 @@
           "predicate": {
             "entity_type": "#vanilla_refresh:cannot_show_health"
           }
-        },
-        {
-          "condition": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "nbt": "{Tags:[\"refresh_entity_misc\"]}"
-          }
         }
       ]
     }
