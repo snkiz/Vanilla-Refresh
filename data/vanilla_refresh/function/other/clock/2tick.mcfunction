@@ -25,6 +25,9 @@ execute if data storage vanilla_refresh_config:config config{trident:1} as @e[ty
 
 
 
+#armor stand
+execute if data storage vanilla_refresh_config:config config{armorstand:1} as @e[type=armor_stand,tag=refresh_entity_stand] at @s if entity @p[distance=..32] run function vanilla_refresh:entity/armor_stand/root
+
 #ladder
 execute if entity @a if data storage vanilla_refresh_config:config config{ladder:1} as @e[type=marker,tag=refresh_ladder] at @s if entity @p[distance=..32] run function vanilla_refresh:block/ladder/marker
 
