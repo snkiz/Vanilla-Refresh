@@ -23,7 +23,7 @@ execute if data storage vanilla_refresh_config:config config{recovery:1} as @a[p
 execute if data storage vanilla_refresh_config:config config{compass:1} as @a[predicate=vanilla_refresh:holding/compass] at @s run function vanilla_refresh:block/compass/root2
 
 #i love echo shards they are so useful definetly
-execute if data storage vanilla_refresh_config:config config{echo:1} as @e[type=item,tag=!refresh_entity_silencer_item,nbt={Item:{id:"minecraft:echo_shard"}}] at @s if entity @e[distance=..1,type=!#vanilla_refresh:cannot_be_silenced,tag=!refresh_entity_silenced,nbt=!{Silent:1b}] run function vanilla_refresh:block/echo/silence
+execute if data storage vanilla_refresh_config:config config{echo:1} as @e[type=item,tag=!refresh_entity_silencer_item] if items entity @s contents echo_shard at @s if entity @e[distance=..1,type=!#vanilla_refresh:cannot_be_silenced,tag=!refresh_entity_silenced,nbt=!{Silent:1b}] run function vanilla_refresh:block/echo/silence
 
 
 

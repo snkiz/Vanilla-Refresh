@@ -54,8 +54,8 @@ execute if data storage vanilla_refresh_config:config config{torch:1} as @e[type
 
 
 #invisibility on armor stands and item frames
-execute if data storage vanilla_refresh_config:config config{invis:1} as @e[type=armor_stand,tag=refresh_entity_stand,tag=!refresh_armorstandbypass,tag=!scorched_golem,tag=!scorched_desertgolem] at @s if entity @p[distance=..16] run function vanilla_refresh:entity/invis/root
-execute if data storage vanilla_refresh_config:config config{invis:1} as @e[type=#vanilla_refresh:item_frames] at @s if entity @p[distance=..16] run function vanilla_refresh:entity/invis/root_itemframe
+execute if data storage vanilla_refresh_config:config config{invis:1} if entity @e[type=splash_potion,limit=1] as @e[type=armor_stand,tag=refresh_entity_stand,tag=!refresh_armorstandbypass,tag=!scorched_golem,tag=!scorched_desertgolem] at @s if entity @p[distance=..16] run function vanilla_refresh:entity/invis/root
+execute if data storage vanilla_refresh_config:config config{invis:1} if entity @e[type=splash_potion,limit=1] as @e[type=#vanilla_refresh:item_frames] at @s if entity @p[distance=..16] run function vanilla_refresh:entity/invis/root_itemframe
 
 
 #day counter daycounter
