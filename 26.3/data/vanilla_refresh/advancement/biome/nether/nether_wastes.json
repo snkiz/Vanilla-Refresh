@@ -1,14 +1,13 @@
 {
   "criteria": {
     "requirement": {
-      "trigger": "minecraft:tick",
+      "trigger": "minecraft:location",
       "conditions": {
         "player": {
           "type": "minecraft:all_of",
           "terms": [
             "vanilla_refresh:setting/biome",
             "vanilla_refresh:condition/adv_nether",
-            "vanilla_refresh:condition/second.tick5",
             "vanilla_refresh:condition/no_toast",
             {
               "type": "minecraft:entity_properties",

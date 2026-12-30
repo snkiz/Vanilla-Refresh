@@ -1,7 +1,7 @@
 {
   "criteria": {
     "requirement": {
-      "trigger": "minecraft:tick",
+      "trigger": "minecraft:location",
       "conditions": {
         "player": [
 
@@ -12,10 +12,6 @@
           {
             "condition": "minecraft:reference",
             "name": "vanilla_refresh:condition/exist_200ticks"
-          },
-          {
-            "condition": "minecraft:reference",
-            "name": "vanilla_refresh:condition/second.tick5"
           },
  {
             "condition": "minecraft:reference",
