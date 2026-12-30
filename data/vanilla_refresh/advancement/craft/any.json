@@ -7935,5 +7935,8 @@
   "yellow_stained_glass_pane_from_glass_pane",
   "yellow_terracotta"
 
-    ]]
+    ]],
+  "rewards": {
+    "function": "vanilla_refresh:block/craft_sound/crafted"
   }
+}

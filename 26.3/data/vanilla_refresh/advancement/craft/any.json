@@ -12345,5 +12345,8 @@
       "yellow_wool_slab",
       "yellow_wool_stairs"
     ]
-  ]
+  ],
+  "rewards": {
+    "function": "vanilla_refresh:block/craft_sound/crafted"
+  }
 }
