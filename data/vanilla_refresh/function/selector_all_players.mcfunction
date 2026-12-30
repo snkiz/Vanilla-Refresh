@@ -31,9 +31,9 @@ execute if score 2min refresh_clock matches 1 run function vanilla_refresh:playe
 # mob health display
     #runs every 2 ticks
 
-    execute if score 2tick refresh_clock matches 1 if data storage vanilla_refresh_config:config config{mob_health:1} if entity @s[advancements={vanilla_refresh:used_spyglass=false},tag=!1_splatus_actionbar_disabled_2] if entity @n[distance=0.001..7,predicate=vanilla_refresh:condition/can_show_health] run function vanilla_refresh:entity/mob_health/display/raycast_init
+    execute if score 2tick refresh_clock matches 1 if data storage vanilla_refresh_config:config config{mob_health:1} if entity @s[advancements={vanilla_refresh:used_spyglass=false},tag=!1_splatus_actionbar_disabled_2] if entity @e[distance=0.001..7,type=!#vanilla_refresh:cannot_show_health,tag=!refresh_entity_misc,predicate=vanilla_refresh:condition/can_show_health,limit=1] run function vanilla_refresh:entity/mob_health/display/raycast_init
 
-    execute if score 2tick refresh_clock matches 1 if data storage vanilla_refresh_config:config config{mob_health:1} if entity @s[advancements={vanilla_refresh:used_spyglass=false},tag=!1_splatus_actionbar_disabled_2] unless entity @n[distance=0.001..7,predicate=vanilla_refresh:condition/can_show_health] run tag @s remove 1_splatus_actionbar_disabled
+    execute if score 2tick refresh_clock matches 1 if data storage vanilla_refresh_config:config config{mob_health:1} if entity @s[advancements={vanilla_refresh:used_spyglass=false},tag=!1_splatus_actionbar_disabled_2,tag=1_splatus_actionbar_disabled] unless entity @e[distance=0.001..7,type=!#vanilla_refresh:cannot_show_health,tag=!refresh_entity_misc,predicate=vanilla_refresh:condition/can_show_health,limit=1] run tag @s remove 1_splatus_actionbar_disabled
 
 #
 
